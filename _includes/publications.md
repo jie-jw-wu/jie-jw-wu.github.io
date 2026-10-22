@@ -7,6 +7,33 @@
 <li>
 <div class="pub-row">
   <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
+    <img src="assets/img/veereview.png" class="teaser img-fluid z-depth-1">
+    <abbr class="badge">VeeReview</abbr>
+  </div>
+  <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
+    <div class="title"><a href="https://arxiv.org/abs/2610.29143">VeeReview: Measuring Build–Verify Pairs in Agent-Authored Pull Requests from a V-Model Perspective</a></div>
+    <div class="author">Gabriel Dautovi, <strong>Jie JW Wu</strong></div>
+    <div class="links">
+       <a href="https://arxiv.org/abs/2610.29143" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Arxiv</a>
+       <a href="https://zenodo.org/records/22884519" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Code</a>
+       <button class="btn btn-sm z-depth-0" onclick="copyBibtex('dautovi2026veereview')" style="font-size: 12px;">Copy BibTeX</button>
+          <textarea id="bibtex_dautovi2026veereview" style="display: none;">
+            @article{dautovi2026veereview,
+              title={VeeReview: Measuring Build--Verify Pairs in Agent-Authored Pull Requests from a V-Model Perspective},
+              author={Dautovi, Gabriel and Wu, Jie JW},
+              journal={arXiv preprint arXiv:2610.29143},
+              year={2026}
+            }
+          </textarea>
+     </div>
+    <div class="periodical"><em>(Under Review)</em></div>
+  </div>
+</div>
+</li>
+
+<li>
+<div class="pub-row">
+  <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
     <img src="assets/img/am.png" class="teaser img-fluid z-depth-1">
     <abbr class="badge">AssumptionMiner</abbr>
   </div>
