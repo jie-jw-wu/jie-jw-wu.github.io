@@ -53,11 +53,16 @@ We investigate the quality foundations, principles, and methodologies that make 
       <span>PhD Student (started Fall 2026)</span>
     </div>
   </div>
+</div>
+
+### Master's Students
+
+<div class="lab-grid">
   <div class="lab-member">
     <div class="lab-avatar"><img src="assets/img/members/josh-dafoe.jpg" alt="Josh Dafoe"></div>
     <div class="lab-member-info">
       <strong><a href="https://jdafoe.com/" target="_blank">Josh Dafoe</a></strong>
-      <span>PhD Student (co-advised by <a href="https://www.mtu.edu/cs/department/people/faculty/chen/" target="_blank">Prof. Bo Chen</a>)</span>
+      <span>Master's Student (co-advised by <a href="https://www.mtu.edu/cs/department/people/faculty/chen/" target="_blank">Prof. Bo Chen</a>)</span>
     </div>
   </div>
 </div>
