@@ -33,7 +33,7 @@
         <a class="image avatar"><img src="{{ site.avatar }}" alt="avatar" /></a>
         {% endif %}
 
-        <h1>{{ site.title }}{% include say-name.html %}</h1>
+        <h1>{{ site.title }}{% include say-name.html %}{% if site.chinese_name %}<span class="name-zh" lang="zh-Hans">{{ site.chinese_name }}</span>{% endif %}</h1>
 
         {% if site.position %}
         <position style="font-size:1.10rem;">{{ site.position }}</position>
