@@ -33,7 +33,7 @@
         <a class="image avatar" href="{{ '/index.html' | relative_url }}"><img src="{{ avatar_url | relative_url }}" alt="avatar" /></a>
         {% endif %}
 
-        <h1>{{ site.title }}</h1>
+        <h1>{{ site.title }}{% include say-name.html %}</h1>
 
         {% if site.position %}
         <position style="font-size:1.10rem;">{{ site.position }}</position>
@@ -102,6 +102,7 @@
       </footer>
     </div>
     <script src="{{ '/assets/js/scale.fix.js' | relative_url }}"></script>
+    <script src="{{ '/assets/js/say-name.js' | relative_url }}"></script>
 
     <script>
       // Add shadow to navigation on scroll

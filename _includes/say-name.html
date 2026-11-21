@@ -1,0 +1,6 @@
+{% comment %}
+  Button that plays a recording of the name. Pass label="..." for the inline
+  version with text; without it, only the speaker icon is shown.
+  The recording is assets/audio/jie-wu.mp3; say-name.js does the playing.
+{% endcomment %}
+<button type="button" class="say-name{% if include.label %} say-name-inline{% endif %}" data-audio="{{ '/assets/audio/jie-wu.mp3' | relative_url }}" aria-label="Listen to how Jie Wu is pronounced" title="Hear how my name is pronounced"><svg viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 7.97v8.05A4.48 4.48 0 0 0 16.5 12zM14 3.23v2.06a7 7 0 0 1 0 13.42v2.06A9 9 0 0 0 14 3.23z"/></svg>{% if include.label %}<span>{{ include.label }}</span>{% endif %}</button>
