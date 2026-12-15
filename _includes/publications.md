@@ -7,6 +7,34 @@
 <li>
 <div class="pub-row">
   <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
+    <img src="assets/img/clarifysdk.png" class="teaser img-fluid z-depth-1">
+    <abbr class="badge">ClarifySDK</abbr>
+  </div>
+  <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
+    <div class="title"><a href="https://arxiv.org/abs/2612.04314">ClarifySDK: A Benchmark and Development Kit for Coding Assistants that Ask Questions</a></div>
+    <div class="author">Cedric Richter, Joshana Shakya, Amal Akli, <strong>Jie JW Wu</strong>, Mike Papadakis</div>
+    <div class="links">
+       <a href="https://arxiv.org/abs/2612.04314" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Arxiv</a>
+       <a href="https://github.com/serval-uni-lu/clarification-competition/" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Code</a>
+       <a href="https://serval-uni-lu.github.io/clarification-competition/" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Competition</a>
+       <button class="btn btn-sm z-depth-0" onclick="copyBibtex('richter2026clarifysdk')" style="font-size: 12px;">Copy BibTeX</button>
+          <textarea id="bibtex_richter2026clarifysdk" style="display: none;">
+            @article{richter2026clarifysdk,
+              title={ClarifySDK: A Benchmark and Development Kit for Coding Assistants that Ask Questions},
+              author={Richter, Cedric and Shakya, Joshana and Akli, Amal and Wu, Jie JW and Papadakis, Mike},
+              journal={arXiv preprint arXiv:2612.04314},
+              year={2026}
+            }
+          </textarea>
+     </div>
+    <div class="periodical"><em>arXiv preprint arXiv:2612.04314, 2026</em></div>
+  </div>
+</div>
+</li>
+
+<li>
+<div class="pub-row">
+  <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
     <img src="assets/img/veereview.png" class="teaser img-fluid z-depth-1">
     <abbr class="badge">VeeReview</abbr>
   </div>
